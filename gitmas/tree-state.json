@@ -7,7 +7,7 @@
   "longestStreak": 11,
   "scale": 0.8928885930718928,
   "fullness": 0.7676194411635517,
-  "twinkle": 0.3,
+  "twinkle": 0.24,
   "weeks": [
     {
       "index": 0,
@@ -408,6 +408,6 @@
       "share": 0.1
     }
   ],
-  "observedOn": "2026-12-24",
+  "observedOn": "2026-12-25",
   "demo": false
 }
